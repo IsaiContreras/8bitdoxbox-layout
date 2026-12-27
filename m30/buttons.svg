@@ -1,0 +1,55 @@
+<svg width="112" height="32" viewBox="0 0 112 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2007_234)">
+<circle cx="16" cy="16" r="16" fill="white"/>
+<mask id="mask0_2007_234" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+<circle cx="16" cy="16" r="16" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_2007_234)">
+<g filter="url(#filter0_f_2007_234)">
+<ellipse cx="10.1395" cy="8.17414" rx="13.8002" ry="12.1824" transform="rotate(-20.0425 10.1395 8.17414)" fill="#B9B9F0"/>
+</g>
+</g>
+<circle cx="16" cy="16" r="15.25" stroke-width="1.5" stroke="url(#paint0_linear_2007_234)"/>
+<path d="M14 22.5L13.2369 17.7306M22 17L18 14.2L12 10L13.2369 17.7306M13.2369 17.7306L18 14.2" stroke-width="2" stroke-miterlimit="1.55572" stroke-linecap="square" stroke-linejoin="bevel" stroke="#16151A"/>
+<circle cx="48" cy="16" r="16" fill="white"/>
+<mask id="mask1_2007_234" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="32" y="0" width="32" height="32">
+<circle cx="48" cy="16" r="16" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask1_2007_234)">
+<g filter="url(#filter1_f_2007_234)">
+<ellipse cx="42.1395" cy="8.17414" rx="13.8002" ry="12.1824" transform="rotate(-20.0425 42.1395 8.17414)" fill="#B9B9F0"/>
+</g>
+</g>
+<circle cx="48" cy="16" r="15.25" stroke-width="1.5" stroke="url(#paint1_linear_2007_234)"/>
+<path d="M49.5 14.5C53 13.5 54.5 18.5 51.5 19.5L46.5 21.5L42.5 12L46.5 10.5C51 9.00001 52 13 49.5 14.5ZM49.5 14.5L44.5 16.5" stroke-width="2" stroke-linecap="round" stroke="#16151A"/>
+<circle cx="76" cy="12" r="12" fill="white"/>
+<circle cx="76" cy="12" r="11.75" stroke-width="0.5" stroke="#B7B7B7"/>
+<path d="M77 6L75.5 17M82 13.5L71 9.5" stroke-width="1.5" stroke="#404040"/>
+<circle cx="100" cy="12" r="12" fill="white"/>
+<circle cx="100" cy="12" r="11.75" stroke-width="0.5" stroke="#B7B7B7"/>
+<path d="M102.5 17.5L100 12M100 12L101.5 7M100 12L95 10.5" stroke-width="1.5" stroke="#404040"/>
+</g>
+<defs>
+<filter id="filter0_f_2007_234" x="-9.48427" y="-10.2124" width="39.2476" height="36.7732" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur_2007_234"/>
+</filter>
+<filter id="filter1_f_2007_234" x="22.5157" y="-10.2124" width="39.2476" height="36.7732" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur_2007_234"/>
+</filter>
+<linearGradient id="paint0_linear_2007_234" x1="27" y1="27" x2="5" y2="1.33365e-06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8888B5"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2007_234" x1="59" y1="27" x2="37" y2="1.33365e-06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8888B5"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<clipPath id="clip0_2007_234">
+<rect width="112" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>
