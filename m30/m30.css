@@ -4,8 +4,8 @@
     height: 187px;
     width: 371px;
     position: fixed;
-    top: 346px;
-    left: 379px;
+    top: 94px;
+    left: 185px;
 }
 
 .custom.disconnected {
@@ -18,15 +18,15 @@
 }
 
 .custom .triggers{
-    width: 341px;
-    height: 119px;
     position: absolute;
-    left: 58px;
+    width: 100px;
+    height: 101px;
+    top: 3px;
+    left: 235px;
 }
 
 .custom .trigger {
-    width:118px;
-    height:119px;
+    position: absolute;
     background: url(triggers.svg);
     background-repeat: no-repeat;
     opacity: 1;
@@ -37,26 +37,31 @@
 }
 
 .custom .trigger.left {
-    float: left;
     background-position: 0 0;
+    width: 84px;
+    height: 18px;
+    left: 0px;
+    top: 0px;
 }
 
 .custom .trigger.right {
-    float: right;
-    background-position: 84 0;
+    background-position-x: -84px;
+    width: 32px;
+    height: 32px;
+    right: 0px;
+    bottom: 0px;
 }
 
 .custom .bumpers {
-    width: 341px;
-    height: 53px;
-    left: 58px;
     position: absolute;
-	top:80px;
+    width: 264px;
+    height: 63px;
+    top: 3px;
+    left: 48px;
 }
 
 .custom .bumper {
-    width: 124px;
-    height: 53px;
+    position: absolute;
     background: url(bumpers.svg);
     background-repeat: no-repeat;
     opacity: 0;
@@ -67,13 +72,19 @@
 }
 
 .custom .bumper.left {
-    float: left;
     background-position: 0 0;
+    width: 84px;
+    height: 18px;
+    left: 0px;
+    top: 0px;
 }
 
 .custom .bumper.right {
-    float: right;
-    background-position: 84 0;
+    background-position-x: -84px;
+    width: 24px;
+    height: 24px;
+    right: 0px;
+    bottom: 0px;
 }
 
 .custom .p0 {
@@ -98,16 +109,16 @@
 
 .custom .arrows {
     position: absolute;
-    width: 216px;
-    height: 36px;
-    top: 150px;
-    left: 188px;
+    width: 65px;
+    height: 49px;
+    top: 82px;
+    left: 149px;
 }
 
 .custom .back {
     background: url(context-buttons.svg);
     background-repeat: no-repeat;
-    background-position: 45 0;
+    background-position-x: -45px;
     width: 16px;
     height: 16px;
     opacity: 0;
@@ -115,7 +126,7 @@
 .custom .start {
     background: url(context-buttons.svg);
     background-repeat: no-repeat;
-    background-position: 0 0;
+    background-position-x: 0px;
     width: 28px;
     height: 8px;
     opacity: 0;
@@ -124,31 +135,31 @@
     opacity: 1;
 }
 
-.custom .back {
-    float: left;
-	margin-right: 43px;
+.custom .start {
+    position: absolute;
+    top: 0px;
+    left: 18px
 }
 
-.custom .start {
-    float: left;
+.custom .back {
+    position: absolute;
+    bottom: 0px;
+	left: 25px;
 }
 
 .custom .abxy {
     position: absolute;
-    width: 130px;
-    height: 150px;
-	top: 80px;
-    left: 316px;
+    width: 75px;
+    height: 83px;
+    top: 51px;
+    left: 223px;
 }
 
 .custom .button {
     position: absolute;
     background: url(buttons.svg);
     background-repeat: no-repeat;
-    width: 50px;
-    height: 50px;
     opacity: 0;
-    transform: scale(1.03, 1.03);
 }
 
 .custom .button.pressed {
@@ -159,71 +170,44 @@
     background-position: 0 0;
     width: 32px;
     height: 32px;
-    top: 94px;
-    right: 76px;
+    bottom: 0px;
+    left: 8px;
 }
 
 .custom .b {
-    background-position: 32px 0px;
+    background-position-x: -32px;
     width: 32px;
     height: 32px;
-    top: 63px;
-    left: 58px;
+    bottom: 18px;
+    right: 0px;
 }
 
 .custom .x {
-    background-position: 64px 0px;
+    background-position-x: -64px;
     width: 24px;
     height: 24px;
-    top: 63px;
-    left: -13px;
+    top: 16px;
+    left: 0px;
 }
 
 .custom .y {
-    background-position: 88px 0px;
+    background-position-x: -88px;
     width: 24px;
     height: 24px;
-    top: 32px;
-    left: 22px;
+    top: 0px;
+    left: 32px;
 }
 
 .custom .sticks {
-    position: absolute;
-    width: 100px;
-    height: 100px;
-    top: 196px;
-    left: 136px;
-}
-
-.custom .stick {
-    position: absolute;
-    background: url(stick.svg);
-    background-repeat: no-repeat;
-    background-position: 0px 0;
-    height: 58px;
-    width: 58px;
-}
-
-.custom .stick.pressed {
-    background-position: -60px 0px;
-}
-
-.custom .stick.left {
-    top: 0;
-    left: 0;
-}
-
-.custom .stick.right {
-    top: 0px;
-    left: 129px;
+    display: none;
 }
 
 .custom .dpad {
     position: absolute;
-    width: 114px;
-    height: 113px;
-    top: 80px;
-    left: 60px;
+    width: 67px;
+    height: 67px;
+    top: 52px;
+    left: 57px;
 }
 
 .custom .face {
@@ -238,33 +222,33 @@
 }
 
 .custom .face.left {
-    background-position: 0px 0px;
+    background-position-x: 0px;
     width: 34px;
-    height: 16px;
-    top: 42px;
-    left: 6px;
+    height: 20px;
+    top: 24px;
+    left: 0px;
 }
 
 .custom .face.up {
-    background-position: 34px 0px;
-    left: 18px;
-    top: 23px;
+    background-position-x: -34px;
     width: 20px;
     height: 34px;
+    left: 24px;
+    top: 0px;
 }
 
 .custom .face.right {
-    background-position: 54px 0px;
+    background-position-x: -54px;
     width: 34px;
-    height: 19px;
-    top: 42px;
-    right: 33px;
+    height: 20px;
+    top: 24px;
+    right: 0px;
 }
 
 .custom .face.down {
-    background-position: 88px 0px;
-	left: 30.5px;
-    bottom: -3px;
+    background-position-x: -88px;
     width: 20px;
     height: 34px;
+    left: 24px;
+    bottom: 0px;
 }
